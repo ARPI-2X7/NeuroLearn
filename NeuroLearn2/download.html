@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Downloading Knowledge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <main class="container center">
+    <section class="panel download-panel">
+      <h2 id="dlTitle">Downloading...</h2>
+      <p id="dlDesc" class="muted">Preparing installation.</p>
+
+      <div class="download-area">
+        <div class="brain-icon"></div>
+        <div class="packets">
+          <div class="packet p1"></div>
+          <div class="packet p2"></div>
+          <div class="packet p3"></div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar"><span id="progressFill"></span></div>
+        <div class="progress-text" id="progressText">10% — Preparing</div>
+      </div>
+
+      <div class="actions">
+        <a id="quizBtn" class="btn btn-primary hidden">Take AI Quiz</a>
+        <a href="library.html" class="btn btn-outline">Back to Library</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

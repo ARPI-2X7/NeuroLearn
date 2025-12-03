@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Connect - Brain Chip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="panel center">
+      <h2>Brain-Chip Connection</h2>
+      <p class="muted">Initializing neural link simulation…</p>
+
+      <div class="scanner">
+        <div class="scan-beam"></div>
+        <div class="scan-details">
+          <div class="step" id="step1">• Scanning Neural Signals…</div>
+          <div class="step" id="step2">• Establishing Chip Connection…</div>
+          <div class="step" id="step3">• Syncing Cognitive Layer…</div>
+          <div class="step" id="step4">• Ready!</div>
+        </div>
+      </div>
+
+      <div id="connControls" class="actions">
+        <button class="btn btn-outline" id="startScan">Start Scan</button>
+        <a class="btn btn-primary hidden" id="toLibrary" href="library.html">Start Downloading Knowledge</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

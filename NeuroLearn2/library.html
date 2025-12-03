@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Knowledge Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html" class="active">Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Knowledge Library</h2>
+      <p class="muted">Select a knowledge module to download directly into your neural memory.</p>
+
+      <div class="grid" id="moduleGrid">
+        <!-- Module cards injected by script.js -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

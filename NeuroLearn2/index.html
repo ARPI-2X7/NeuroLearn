@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brain-Linked Knowledge Downloader</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Neuralink-inspired Knowledge Downloader - simulation" />
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-logout" onclick="logout()" title="Logout">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container center">
+    <section class="hero">
+      <div class="holo-wrap">
+        <div class="brain" aria-hidden="true">
+          <div class="layer layer-1"></div>
+          <div class="layer layer-2"></div>
+          <div class="layer layer-3"></div>
+        </div>
+        <div class="holo-grid"></div>
+      </div>
+
+      <h1 class="title">Brain-Linked Knowledge Downloader</h1>
+      <p class="subtitle">Future-Tech Simulation – Learn at the Speed of Thought</p>
+
+      <div class="cta">
+        <a class="btn btn-primary" href="connection.html" id="connectBtn">Connect Brain Chip</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

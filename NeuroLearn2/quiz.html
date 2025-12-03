@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="panel quiz-panel">
+      <h2 id="quizTitle">AI Quiz</h2>
+      <div id="quizCard" class="quiz-card">
+        <!-- Question injected here -->
+        <div id="qText" class="q-text"></div>
+        <div id="qOpts" class="q-opts"></div>
+        <div class="quiz-actions">
+          <button id="nextBtn" class="btn btn-primary">Next Question</button>
+        </div>
+      </div>
+
+      <div id="resultCard" class="result-card hidden">
+        <h3>Neural Score</h3>
+        <div id="scoreDisplay" class="score-display"></div>
+        <div class="actions">
+          <a href="dashboard.html" class="btn btn-primary">Finish to Dashboard</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

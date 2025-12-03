@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neural Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+  <script>
+  // Page protection: redirect to login if not authenticated
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+  }
+  </script>
+  <nav class="nav">
+  <div class="brand">NEUROLEARN</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-logout" onclick="logout()" title="Logout">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Final Dashboard</h2>
+      <p class="muted">Installed modules and quiz performance.</p>
+
+      <div class="dashboard-grid" id="dashboardGrid">
+        <!-- Injected by script.js -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Brain-Chip Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+  <main class="container center">
+    <section class="auth-panel">
+      <h1 class="auth-title">Create Brain-Chip Account</h1>
+      <p class="muted">Register to enable brain-linked downloads and AI quizzes.</p>
+
+      <form id="signupForm" class="auth-card">
+        <label class="field">
+          <span class="field-label">Email</span>
+          <input id="signupEmail" type="email" required placeholder="you@neurodomain.tech" />
+        </label>
+        <label class="field">
+          <span class="field-label">Password</span>
+          <input id="signupPassword" type="password" required placeholder="Create a strong password" />
+        </label>
+
+        <div class="auth-actions">
+          <button type="submit" class="btn btn-primary">Sign Up</button>
+          <a href="login.html" class="btn btn-outline">Back to Login</a>
+        </div>
+      </form>
+
+      <div id="signupMsg" class="muted small-muted" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
